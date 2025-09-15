@@ -1,0 +1,19 @@
+.nav {
+  width: 100%;
+  position: fixed;
+  top: 0;
+}
+
+.footer {
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+}
+
+.myButton {
+  height: 80vh;
+  width: full;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
