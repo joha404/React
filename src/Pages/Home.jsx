@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { getAllPosts } from "../api/home/home";
+import Hero from "../components/home/Hero";
 
 export default function Home() {
   const [isShowing, setIsShowing] = useState(false);
@@ -29,14 +30,7 @@ export default function Home() {
 
   return (
     <div>
-      {loading && "Loading....."}
-      {data.map((mahin, index) => (
-        <div key={index}>
-          <p>{mahin.userId}</p>
-          <h1>{mahin.title}</h1>
-          <p>{mahin.body}</p>
-        </div>
-      ))}
+      <Hero />
     </div>
   );
 }

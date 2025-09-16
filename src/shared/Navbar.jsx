@@ -1,22 +1,46 @@
-import "./navbar.css";
+import React from "react";
+import { Link } from "react-router-dom";
 
 export default function Navbar() {
   return (
     <div>
-      <ul>
-        <li>
-          <a href="#home">Home</a>
-        </li>
-        <li>
-          <a href="#news">News</a>
-        </li>
-        <li>
-          <a href="#contact">Contact</a>
-        </li>
-        <li>
-          <a href="#about">About</a>
-        </li>
-      </ul>
+      <nav className="navbar navbar-expand-sm navbar-dark bg-dark">
+        <div className="container-fluid">
+          Logo
+          <button
+            className="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mynavbar"
+          >
+            <span className="navbar-toggler-icon"></span>
+          </button>
+          <div className="collapse navbar-collapse" id="mynavbar">
+            <ul className="navbar-nav me-auto">
+              <Link to="/" className="nav-link">
+                Home
+              </Link>
+              <Link to="/about" className="nav-link">
+                Link
+              </Link>
+              <Link to="contact" className="nav-link">
+                Contact
+              </Link>
+            </ul>
+            <form className="d-flex">
+              <input
+                className="form-control me-2"
+                type="text"
+                placeholder="Search"
+              />
+              <button className="btn btn-primary" type="button">
+                Search
+              </button>
+            </form>
+          </div>
+        </div>
+      </nav>
+      ;
     </div>
   );
 }
