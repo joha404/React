@@ -1,6 +1,8 @@
 import axios from "axios";
 
-export const getAllPosts = async () => {
-  const res = await axios.get("https://jsonplaceholder.typicode.com/posts");
+export const getAllProducts = async () => {
+  const res = await axios.get(
+    "https://khaled291039-mern-express.onrender.com/api/product/all"
+  );
   return res;
 };

@@ -27,20 +27,9 @@ export default function Navbar() {
                 Contact
               </Link>
             </ul>
-            <form className="d-flex">
-              <input
-                className="form-control me-2"
-                type="text"
-                placeholder="Search"
-              />
-              <button className="btn btn-primary" type="button">
-                Search
-              </button>
-            </form>
           </div>
         </div>
       </nav>
-      ;
     </div>
   );
 }
